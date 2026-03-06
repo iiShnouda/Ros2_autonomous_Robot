@@ -2,21 +2,6 @@
 
 Autonomous differential drive robot — ROS2 Humble + Ignition Fortress.
 
----
-
-```
-Copyright (c) 2024 [Your Name]
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Software, provided the above copyright notice appears
-in all copies.
-```
-
-It is the most permissive common open-source license. Most ROS packages use it.
-
----
-
 ## Project overview
 
 The robot spawns in a three-zone race track world. It builds a map using SLAM, then navigates autonomously through all three zones in a loop:
